@@ -1,0 +1,10 @@
+app:
+  name: Pulse Player
+  description: Мобільний аудіоплеєр
+  path: main.py
+
+android:
+  package: com.pulse.player
+  permissions:
+    - android.permission.READ_MEDIA_AUDIO
+    - android.permission.READ_EXTERNAL_STORAGE
